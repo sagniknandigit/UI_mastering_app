@@ -1,11 +1,13 @@
 import { StatusBar } from 'expo-status-bar';
 import { StyleSheet, Text, View } from 'react-native';
+import IntroScreenImage from './src/assets/Screens/IntroScreenImage';
+import HomeScreen from './src/assets/Screens/HomeScreen';
+import PaymentScreen from './src/assets/Screens/PaymentScreen';
 
 export default function App() {
   return (
     <View style={styles.container}>
-      <Text>Open up App.tsx to start working on your app!</Text>
-      <StatusBar style="auto" />
+      <PaymentScreen/>
     </View>
   );
 }
@@ -14,7 +16,6 @@ const styles = StyleSheet.create({
   container: {
     flex: 1,
     backgroundColor: '#fff',
-    alignItems: 'center',
-    justifyContent: 'center',
+    position:'relative'
   },
 });
